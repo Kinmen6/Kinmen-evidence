@@ -2,9 +2,9 @@
   "format": "KINMEN-EVIDENCE-INDEX-1",
   "repo": "https://github.com/Kinmen6/Kinmen-evidence",
   "recordsDir": "records/",
-  "generatedAt": "2026-12-06T12:39:17.190Z",
+  "generatedAt": "2026-12-06T21:00:57.074Z",
   "note": "每期每个阶段一个固定 commit 链接，可直达 GitHub 存证文件。",
-  "total": 2581,
+  "total": 2582,
   "entries": [
     {
       "id": "2020-001",
@@ -18072,6 +18072,13 @@
       "file": "records/2026-340-revealed.json",
       "commit": "b13efe2fadc685279b7082620d60a358a0096a3c",
       "url": "https://github.com/Kinmen6/Kinmen-evidence/blob/b13efe2fadc685279b7082620d60a358a0096a3c/records/2026-340-revealed.json"
+    },
+    {
+      "id": "2026-341",
+      "phase": "precommit",
+      "file": "records/2026-341-precommit.json",
+      "commit": "1546892439a0e4d0ea66fcf1a022c91a583b2864",
+      "url": "https://github.com/Kinmen6/Kinmen-evidence/blob/1546892439a0e4d0ea66fcf1a022c91a583b2864/records/2026-341-precommit.json"
     }
   ]
 }
