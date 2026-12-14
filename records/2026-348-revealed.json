@@ -1,0 +1,23 @@
+{
+  "id": "2026-348",
+  "drawDate": "2026-12-14",
+  "year": 2026,
+  "issueNumber": "348",
+  "commitment": "8bee642629113b6dd5c3f5b2569695eec85eb55436dc4f9a5df1ec37ff9d3a39",
+  "seed": "9c552eacccc656f092bea581cc3ce67cae2471508ff09b5639e4ee36409bb272",
+  "salt": "c2cbf49b6bd330b6232a0616c894ace05892671ae9a632b4798e00769d9dc020",
+  "numbers": [
+    40,
+    15,
+    19,
+    13,
+    38,
+    39
+  ],
+  "special": 45,
+  "commitAlgorithm": "SEED-COMMIT-3.0",
+  "revealedAt": "2026-12-14T12:32:45.002Z",
+  "drawingStartedAt": 1797251400000,
+  "scheduledRevealAt": 1797251400000,
+  "releaseTrigger": "core-scheduled-reveal"
+}
