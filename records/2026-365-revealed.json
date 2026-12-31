@@ -1,0 +1,23 @@
+{
+  "id": "2026-365",
+  "drawDate": "2026-12-31",
+  "year": 2026,
+  "issueNumber": "365",
+  "commitment": "fd4876762e7fbafa87b12b1f6bb1260b39669e7a89701fb96b41ef42b140c7cc",
+  "seed": "6a8473a0e5cd79461d63096597501442a46449f9615d980d6fad69cb69a6865a",
+  "salt": "1b5378736065af4a8f71084f94fb7684633e37ca80ae8a9a08a17d6d14368a38",
+  "numbers": [
+    15,
+    6,
+    19,
+    7,
+    10,
+    46
+  ],
+  "special": 23,
+  "commitAlgorithm": "SEED-COMMIT-3.0",
+  "revealedAt": "2026-12-31T12:32:45.003Z",
+  "drawingStartedAt": 1798720200001,
+  "scheduledRevealAt": 1798720200000,
+  "releaseTrigger": "core-scheduled-reveal"
+}
