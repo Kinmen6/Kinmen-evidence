@@ -1,0 +1,9 @@
+{
+  "id": "2027-001",
+  "drawDate": "2027-01-01",
+  "year": 2027,
+  "issueNumber": "001",
+  "commitment": "ce614075d737e4dbbe976eae1fea5292e0d560a9f55c01e164e59c4a6ae39a99",
+  "seed": "a3277482bd26aaf6ddd391089e4371cee7d631ab972a07338259ae0e2f3213a5",
+  "commitAlgorithm": "SEED-COMMIT-3.0"
+}
