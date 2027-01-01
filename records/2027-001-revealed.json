@@ -1,0 +1,23 @@
+{
+  "id": "2027-001",
+  "drawDate": "2027-01-01",
+  "year": 2027,
+  "issueNumber": "001",
+  "commitment": "ce614075d737e4dbbe976eae1fea5292e0d560a9f55c01e164e59c4a6ae39a99",
+  "seed": "a3277482bd26aaf6ddd391089e4371cee7d631ab972a07338259ae0e2f3213a5",
+  "salt": "9c38b7055acb7c4c5ab41407be7fd34d40f0b5ac4105771adc3cade3f1c4ffa0",
+  "numbers": [
+    5,
+    14,
+    32,
+    1,
+    6,
+    43
+  ],
+  "special": 8,
+  "commitAlgorithm": "SEED-COMMIT-3.0",
+  "revealedAt": "2027-01-01T12:32:45.001Z",
+  "drawingStartedAt": 1798806600000,
+  "scheduledRevealAt": 1798806600000,
+  "releaseTrigger": "core-scheduled-reveal"
+}
